@@ -34,12 +34,7 @@
 ## Статистика
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Particlend&show_icons=true&hide_border=true&bg_color=0B0614&title_color=C9A7FF&icon_color=8AB4F8&text_color=E6E1FF&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Particlend&layout=compact&langs_count=6&hide_border=true&bg_color=0B0614&title_color=C9A7FF&text_color=E6E1FF" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Particlend&hide_border=true&background=0B0614&border=6D28D9&stroke=C9A7FF&ring=8B5CF6&fire=8AB4F8&currStreakLabel=C9A7FF&sideLabels=E6E1FF&dates=9CA3AF" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Particlend&theme=dracula" alt="GitHub stats" />
 </p>
 
 ## Steam
