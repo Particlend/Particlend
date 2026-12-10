@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="PARTICLEND - python, linux, winter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0614"/>
+      <stop offset="0.45" stop-color="#241047"/>
+      <stop offset="0.75" stop-color="#3b1d6e"/>
+      <stop offset="1" stop-color="#0c1a2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.85">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <g stroke="#c7d2fe" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <g transform="translate(120 70) scale(1.1)" opacity="0.35">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    </g>
+    <g transform="translate(230 210) scale(0.8)" opacity="0.22">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    </g>
+    <g transform="translate(980 80) scale(1.25)" opacity="0.28">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    </g>
+    <g transform="translate(1080 220) scale(0.9)" opacity="0.2">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    </g>
+    <g transform="translate(760 50) scale(0.6)" opacity="0.18">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    </g>
+    <g transform="translate(420 250) scale(0.7)" opacity="0.16">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    </g>
+    <g transform="translate(650 265) scale(0.55)" opacity="0.14">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    </g>
+    <g transform="translate(60 240) scale(0.5)" opacity="0.14">
+      <line x1="0" y1="-9" x2="0" y2="9"/>
+      <line x1="-7.8" y1="-4.5" x2="7.8" y2="4.5"/>
+      <line x1="-7.8" y1="4.5" x2="7.8" y2="-4.5"/>
+    </g>
+  </g>
+
+  <text x="600" y="148" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="66" font-weight="600" letter-spacing="14" fill="#f3e8ff">PARTICLEND</text>
+  <text x="600" y="194" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" letter-spacing="6" fill="#a5b4fc">PYTHON · LINUX · WINTER</text>
+  <line x1="440" y1="220" x2="760" y2="220" stroke="#8ab4f8" stroke-opacity="0.55" stroke-width="1"/>
+</svg>
