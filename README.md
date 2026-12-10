@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Particlend/Particlend/main/assets/banner.svg?v=3" alt="PARTICLEND — python, linux, winter" width="100%" />
+<img src="https://raw.githubusercontent.com/Particlend/Particlend/main/assets/winter-banner.svg" alt="PARTICLEND — python, linux, winter" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=C9A7FF&center=true&vCenter=true&width=620&lines=python+%C2%B7+linux+%C2%B7+ai;arch+linux+%2B+hyprland;winter+mode%3A+on" alt="python · linux · ai" />
 
