@@ -44,7 +44,7 @@
 
 <p align="center">
   <a href="https://steamcommunity.com/profiles/76561199555782178">
-    <img src="https://github-readme-steam-card.vercel.app/status/?steamid=76561199555782178&show_in_game_bg=true&show_recent_game_bg=false" alt="Steam: Part1cle" width="500" />
+    <img src="https://github-readme-steam-card.vercel.app/status/?steamid=76561199555782178&show_in_game_bg=true&show_recent_game_bg=false" alt="Steam: Part1cle" width="720" />
   </a>
 </p>
 
