@@ -30,10 +30,14 @@
 | **[pizza_maker](https://github.com/Particlend/pizza_maker)** | Закусочная «Братья Цыплята» | Python |
 | **[Safes](https://github.com/Particlend/Safes)** | Заметки | — |
 
-## Статистика
+## Активность
 
 <p align="center">
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Particlend&theme=dracula" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Particlend/Particlend/output/snake.svg" alt="contribution snake" />
 </p>
 
 ## Steam
@@ -42,12 +46,6 @@
   <a href="https://steamcommunity.com/profiles/76561199555782178">
     <img src="https://github-readme-steam-card.vercel.app/status/?steamid=76561199555782178&show_in_game_bg=true&show_recent_game_bg=false" alt="Steam: Part1cle" width="500" />
   </a>
-</p>
-
-## Змейка
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Particlend/Particlend/output/snake.svg" alt="contribution snake" />
 </p>
 
 <p align="center"><sub>winter mode · arch linux · hyprland</sub></p>
